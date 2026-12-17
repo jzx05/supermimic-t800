@@ -1,0 +1,695 @@
+{
+ "aiming1_subject1": {
+  "seconds": 239.4,
+  "frac_beyond_soft_limit": 0.341,
+  "frac_selfcollide_2cm": 0.015,
+  "foot_z_p1": 0.011,
+  "frac_feet_airborne_15cm": 0.0,
+  "root_z_min": 0.723,
+  "max_joint_vel": 13.9
+ },
+ "aiming1_subject4": {
+  "seconds": 239.4,
+  "frac_beyond_soft_limit": 0.548,
+  "frac_selfcollide_2cm": 0.079,
+  "foot_z_p1": 0.011,
+  "frac_feet_airborne_15cm": 0.005,
+  "root_z_min": 0.091,
+  "max_joint_vel": 23.4
+ },
+ "aiming2_subject2": {
+  "seconds": 305.7,
+  "frac_beyond_soft_limit": 0.985,
+  "frac_selfcollide_2cm": 0.003,
+  "foot_z_p1": 0.01,
+  "frac_feet_airborne_15cm": 0.001,
+  "root_z_min": 0.697,
+  "max_joint_vel": 25.7
+ },
+ "aiming2_subject3": {
+  "seconds": 305.7,
+  "frac_beyond_soft_limit": 0.689,
+  "frac_selfcollide_2cm": 0.163,
+  "foot_z_p1": 0.013,
+  "frac_feet_airborne_15cm": 0.0,
+  "root_z_min": 0.398,
+  "max_joint_vel": 20.7
+ },
+ "aiming2_subject5": {
+  "seconds": 305.7,
+  "frac_beyond_soft_limit": 0.455,
+  "frac_selfcollide_2cm": 0.009,
+  "foot_z_p1": 0.01,
+  "frac_feet_airborne_15cm": 0.0,
+  "root_z_min": 0.556,
+  "max_joint_vel": 26.5
+ },
+ "dance1_subject1": {
+  "seconds": 131.5,
+  "frac_beyond_soft_limit": 0.746,
+  "frac_selfcollide_2cm": 0.022,
+  "foot_z_p1": 0.014,
+  "frac_feet_airborne_15cm": 0.01,
+  "root_z_min": 0.441,
+  "max_joint_vel": 33.8
+ },
+ "dance1_subject2": {
+  "seconds": 131.5,
+  "frac_beyond_soft_limit": 0.731,
+  "frac_selfcollide_2cm": 0.048,
+  "foot_z_p1": 0.01,
+  "frac_feet_airborne_15cm": 0.002,
+  "root_z_min": 0.495,
+  "max_joint_vel": 37.2
+ },
+ "dance1_subject3": {
+  "seconds": 131.5,
+  "frac_beyond_soft_limit": 0.646,
+  "frac_selfcollide_2cm": 0.014,
+  "foot_z_p1": 0.013,
+  "frac_feet_airborne_15cm": 0.001,
+  "root_z_min": 0.724,
+  "max_joint_vel": 32.5
+ },
+ "dance2_subject1": {
+  "seconds": 225.7,
+  "frac_beyond_soft_limit": 0.611,
+  "frac_selfcollide_2cm": 0.034,
+  "foot_z_p1": 0.014,
+  "frac_feet_airborne_15cm": 0.01,
+  "root_z_min": 0.525,
+  "max_joint_vel": 40.2
+ },
+ "dance2_subject2": {
+  "seconds": 225.7,
+  "frac_beyond_soft_limit": 0.833,
+  "frac_selfcollide_2cm": 0.027,
+  "foot_z_p1": 0.012,
+  "frac_feet_airborne_15cm": 0.007,
+  "root_z_min": 0.653,
+  "max_joint_vel": 44.9
+ },
+ "dance2_subject3": {
+  "seconds": 225.7,
+  "frac_beyond_soft_limit": 0.717,
+  "frac_selfcollide_2cm": 0.051,
+  "foot_z_p1": 0.013,
+  "frac_feet_airborne_15cm": 0.008,
+  "root_z_min": 0.8,
+  "max_joint_vel": 36.0
+ },
+ "dance2_subject4": {
+  "seconds": 225.7,
+  "frac_beyond_soft_limit": 0.57,
+  "frac_selfcollide_2cm": 0.069,
+  "foot_z_p1": 0.013,
+  "frac_feet_airborne_15cm": 0.026,
+  "root_z_min": 0.124,
+  "max_joint_vel": 51.5
+ },
+ "dance2_subject5": {
+  "seconds": 225.7,
+  "frac_beyond_soft_limit": 0.755,
+  "frac_selfcollide_2cm": 0.008,
+  "foot_z_p1": 0.011,
+  "frac_feet_airborne_15cm": 0.004,
+  "root_z_min": 0.807,
+  "max_joint_vel": 31.6
+ },
+ "fallAndGetUp1_subject1": {
+  "seconds": 168.2,
+  "frac_beyond_soft_limit": 0.745,
+  "frac_selfcollide_2cm": 0.063,
+  "foot_z_p1": -0.015,
+  "frac_feet_airborne_15cm": 0.02,
+  "root_z_min": 0.013,
+  "max_joint_vel": 26.4
+ },
+ "fallAndGetUp1_subject4": {
+  "seconds": 168.2,
+  "frac_beyond_soft_limit": 0.731,
+  "frac_selfcollide_2cm": 0.197,
+  "foot_z_p1": -0.026,
+  "frac_feet_airborne_15cm": 0.018,
+  "root_z_min": 0.053,
+  "max_joint_vel": 27.0
+ },
+ "fallAndGetUp1_subject5": {
+  "seconds": 168.2,
+  "frac_beyond_soft_limit": 0.909,
+  "frac_selfcollide_2cm": 0.048,
+  "foot_z_p1": -0.006,
+  "frac_feet_airborne_15cm": 0.01,
+  "root_z_min": 0.09,
+  "max_joint_vel": 28.8
+ },
+ "fallAndGetUp2_subject2": {
+  "seconds": 163.9,
+  "frac_beyond_soft_limit": 0.861,
+  "frac_selfcollide_2cm": 0.105,
+  "foot_z_p1": -0.041,
+  "frac_feet_airborne_15cm": 0.007,
+  "root_z_min": 0.012,
+  "max_joint_vel": 32.1
+ },
+ "fallAndGetUp2_subject3": {
+  "seconds": 163.9,
+  "frac_beyond_soft_limit": 0.591,
+  "frac_selfcollide_2cm": 0.095,
+  "foot_z_p1": -0.026,
+  "frac_feet_airborne_15cm": 0.04,
+  "root_z_min": 0.051,
+  "max_joint_vel": 15.8
+ },
+ "fallAndGetUp3_subject1": {
+  "seconds": 102.2,
+  "frac_beyond_soft_limit": 0.528,
+  "frac_selfcollide_2cm": 0.044,
+  "foot_z_p1": 0.008,
+  "frac_feet_airborne_15cm": 0.001,
+  "root_z_min": 0.019,
+  "max_joint_vel": 29.8
+ },
+ "fight1_subject2": {
+  "seconds": 244.9,
+  "frac_beyond_soft_limit": 0.741,
+  "frac_selfcollide_2cm": 0.043,
+  "foot_z_p1": 0.013,
+  "frac_feet_airborne_15cm": 0.009,
+  "root_z_min": 0.496,
+  "max_joint_vel": 40.4
+ },
+ "fight1_subject3": {
+  "seconds": 244.9,
+  "frac_beyond_soft_limit": 0.805,
+  "frac_selfcollide_2cm": 0.054,
+  "foot_z_p1": 0.014,
+  "frac_feet_airborne_15cm": 0.011,
+  "root_z_min": 0.21,
+  "max_joint_vel": 36.5
+ },
+ "fight1_subject5": {
+  "seconds": 244.9,
+  "frac_beyond_soft_limit": 0.903,
+  "frac_selfcollide_2cm": 0.003,
+  "foot_z_p1": 0.013,
+  "frac_feet_airborne_15cm": 0.004,
+  "root_z_min": 0.71,
+  "max_joint_vel": 33.3
+ },
+ "fightAndSports1_subject1": {
+  "seconds": 245.1,
+  "frac_beyond_soft_limit": 0.796,
+  "frac_selfcollide_2cm": 0.04,
+  "foot_z_p1": 0.012,
+  "frac_feet_airborne_15cm": 0.013,
+  "root_z_min": 0.426,
+  "max_joint_vel": 29.7
+ },
+ "fightAndSports1_subject4": {
+  "seconds": 245.1,
+  "frac_beyond_soft_limit": 0.643,
+  "frac_selfcollide_2cm": 0.073,
+  "foot_z_p1": 0.011,
+  "frac_feet_airborne_15cm": 0.011,
+  "root_z_min": 0.609,
+  "max_joint_vel": 46.1
+ },
+ "ground1_subject1": {
+  "seconds": 158.0,
+  "frac_beyond_soft_limit": 0.788,
+  "frac_selfcollide_2cm": 0.152,
+  "foot_z_p1": 0.0,
+  "frac_feet_airborne_15cm": 0.025,
+  "root_z_min": 0.097,
+  "max_joint_vel": 29.5
+ },
+ "ground1_subject4": {
+  "seconds": 158.0,
+  "frac_beyond_soft_limit": 0.843,
+  "frac_selfcollide_2cm": 0.07,
+  "foot_z_p1": 0.02,
+  "frac_feet_airborne_15cm": 0.039,
+  "root_z_min": 0.116,
+  "max_joint_vel": 21.1
+ },
+ "ground1_subject5": {
+  "seconds": 158.0,
+  "frac_beyond_soft_limit": 0.904,
+  "frac_selfcollide_2cm": 0.172,
+  "foot_z_p1": 0.015,
+  "frac_feet_airborne_15cm": 0.09,
+  "root_z_min": 0.153,
+  "max_joint_vel": 14.0
+ },
+ "ground2_subject2": {
+  "seconds": 185.0,
+  "frac_beyond_soft_limit": 0.934,
+  "frac_selfcollide_2cm": 0.333,
+  "foot_z_p1": -0.018,
+  "frac_feet_airborne_15cm": 0.009,
+  "root_z_min": 0.072,
+  "max_joint_vel": 34.7
+ },
+ "ground2_subject3": {
+  "seconds": 185.0,
+  "frac_beyond_soft_limit": 0.772,
+  "frac_selfcollide_2cm": 0.182,
+  "foot_z_p1": 0.005,
+  "frac_feet_airborne_15cm": 0.034,
+  "root_z_min": 0.119,
+  "max_joint_vel": 19.2
+ },
+ "jumps1_subject1": {
+  "seconds": 244.4,
+  "frac_beyond_soft_limit": 0.307,
+  "frac_selfcollide_2cm": 0.006,
+  "foot_z_p1": 0.012,
+  "frac_feet_airborne_15cm": 0.07,
+  "root_z_min": 0.71,
+  "max_joint_vel": 24.0
+ },
+ "jumps1_subject2": {
+  "seconds": 244.4,
+  "frac_beyond_soft_limit": 0.415,
+  "frac_selfcollide_2cm": 0.022,
+  "foot_z_p1": -0.012,
+  "frac_feet_airborne_15cm": 0.07,
+  "root_z_min": 0.035,
+  "max_joint_vel": 38.6
+ },
+ "jumps1_subject5": {
+  "seconds": 244.4,
+  "frac_beyond_soft_limit": 0.917,
+  "frac_selfcollide_2cm": 0.004,
+  "foot_z_p1": 0.017,
+  "frac_feet_airborne_15cm": 0.02,
+  "root_z_min": 0.79,
+  "max_joint_vel": 31.8
+ },
+ "multipleActions1_subject1": {
+  "seconds": 152.9,
+  "frac_beyond_soft_limit": 0.468,
+  "frac_selfcollide_2cm": 0.019,
+  "foot_z_p1": -0.011,
+  "frac_feet_airborne_15cm": 0.018,
+  "root_z_min": 0.007,
+  "max_joint_vel": 18.5
+ },
+ "multipleActions1_subject2": {
+  "seconds": 152.9,
+  "frac_beyond_soft_limit": 0.711,
+  "frac_selfcollide_2cm": 0.018,
+  "foot_z_p1": -0.0,
+  "frac_feet_airborne_15cm": 0.0,
+  "root_z_min": 0.055,
+  "max_joint_vel": 19.2
+ },
+ "multipleActions1_subject3": {
+  "seconds": 152.9,
+  "frac_beyond_soft_limit": 0.781,
+  "frac_selfcollide_2cm": 0.022,
+  "foot_z_p1": -0.013,
+  "frac_feet_airborne_15cm": 0.001,
+  "root_z_min": 0.029,
+  "max_joint_vel": 21.4
+ },
+ "multipleActions1_subject4": {
+  "seconds": 152.9,
+  "frac_beyond_soft_limit": 0.821,
+  "frac_selfcollide_2cm": 0.095,
+  "foot_z_p1": -0.034,
+  "frac_feet_airborne_15cm": 0.003,
+  "root_z_min": 0.048,
+  "max_joint_vel": 24.6
+ },
+ "obstacles1_subject1": {
+  "seconds": 179.7,
+  "frac_beyond_soft_limit": 0.426,
+  "frac_selfcollide_2cm": 0.022,
+  "foot_z_p1": 0.014,
+  "frac_feet_airborne_15cm": 0.348,
+  "root_z_min": 0.72,
+  "max_joint_vel": 24.9
+ },
+ "obstacles1_subject2": {
+  "seconds": 179.7,
+  "frac_beyond_soft_limit": 0.766,
+  "frac_selfcollide_2cm": 0.024,
+  "foot_z_p1": 0.015,
+  "frac_feet_airborne_15cm": 0.422,
+  "root_z_min": 0.786,
+  "max_joint_vel": 36.9
+ },
+ "obstacles1_subject5": {
+  "seconds": 179.7,
+  "frac_beyond_soft_limit": 0.498,
+  "frac_selfcollide_2cm": 0.007,
+  "foot_z_p1": 0.021,
+  "frac_feet_airborne_15cm": 0.538,
+  "root_z_min": 0.893,
+  "max_joint_vel": 29.2
+ },
+ "obstacles2_subject1": {
+  "seconds": 244.1,
+  "frac_beyond_soft_limit": 0.386,
+  "frac_selfcollide_2cm": 0.017,
+  "foot_z_p1": 0.012,
+  "frac_feet_airborne_15cm": 0.259,
+  "root_z_min": 0.432,
+  "max_joint_vel": 30.6
+ },
+ "obstacles2_subject2": {
+  "seconds": 244.1,
+  "frac_beyond_soft_limit": 0.784,
+  "frac_selfcollide_2cm": 0.027,
+  "foot_z_p1": 0.011,
+  "frac_feet_airborne_15cm": 0.14,
+  "root_z_min": 0.492,
+  "max_joint_vel": 34.4
+ },
+ "obstacles2_subject5": {
+  "seconds": 244.1,
+  "frac_beyond_soft_limit": 0.657,
+  "frac_selfcollide_2cm": 0.003,
+  "foot_z_p1": 0.021,
+  "frac_feet_airborne_15cm": 0.521,
+  "root_z_min": 0.805,
+  "max_joint_vel": 35.9
+ },
+ "obstacles3_subject3": {
+  "seconds": 131.1,
+  "frac_beyond_soft_limit": 0.304,
+  "frac_selfcollide_2cm": 0.035,
+  "foot_z_p1": 0.021,
+  "frac_feet_airborne_15cm": 0.058,
+  "root_z_min": 0.5,
+  "max_joint_vel": 15.9
+ },
+ "obstacles3_subject4": {
+  "seconds": 131.1,
+  "frac_beyond_soft_limit": 0.37,
+  "frac_selfcollide_2cm": 0.028,
+  "foot_z_p1": 0.013,
+  "frac_feet_airborne_15cm": 0.384,
+  "root_z_min": 0.732,
+  "max_joint_vel": 21.1
+ },
+ "obstacles4_subject2": {
+  "seconds": 246.7,
+  "frac_beyond_soft_limit": 0.726,
+  "frac_selfcollide_2cm": 0.006,
+  "foot_z_p1": 0.016,
+  "frac_feet_airborne_15cm": 0.463,
+  "root_z_min": 0.8,
+  "max_joint_vel": 27.0
+ },
+ "obstacles4_subject3": {
+  "seconds": 246.7,
+  "frac_beyond_soft_limit": 0.637,
+  "frac_selfcollide_2cm": 0.077,
+  "foot_z_p1": 0.025,
+  "frac_feet_airborne_15cm": 0.339,
+  "root_z_min": 0.484,
+  "max_joint_vel": 34.0
+ },
+ "obstacles4_subject4": {
+  "seconds": 246.7,
+  "frac_beyond_soft_limit": 0.522,
+  "frac_selfcollide_2cm": 0.027,
+  "foot_z_p1": 0.012,
+  "frac_feet_airborne_15cm": 0.293,
+  "root_z_min": 0.477,
+  "max_joint_vel": 37.5
+ },
+ "obstacles5_subject2": {
+  "seconds": 246.2,
+  "frac_beyond_soft_limit": 0.714,
+  "frac_selfcollide_2cm": 0.033,
+  "foot_z_p1": 0.017,
+  "frac_feet_airborne_15cm": 0.418,
+  "root_z_min": 0.095,
+  "max_joint_vel": 53.3
+ },
+ "obstacles5_subject3": {
+  "seconds": 246.2,
+  "frac_beyond_soft_limit": 0.722,
+  "frac_selfcollide_2cm": 0.058,
+  "foot_z_p1": 0.021,
+  "frac_feet_airborne_15cm": 0.193,
+  "root_z_min": 0.346,
+  "max_joint_vel": 29.9
+ },
+ "obstacles5_subject4": {
+  "seconds": 246.2,
+  "frac_beyond_soft_limit": 0.725,
+  "frac_selfcollide_2cm": 0.239,
+  "foot_z_p1": 0.01,
+  "frac_feet_airborne_15cm": 0.0,
+  "root_z_min": 0.393,
+  "max_joint_vel": 17.1
+ },
+ "obstacles6_subject1": {
+  "seconds": 251.7,
+  "frac_beyond_soft_limit": 0.494,
+  "frac_selfcollide_2cm": 0.142,
+  "foot_z_p1": 0.015,
+  "frac_feet_airborne_15cm": 0.368,
+  "root_z_min": 0.432,
+  "max_joint_vel": 14.5
+ },
+ "obstacles6_subject4": {
+  "seconds": 251.7,
+  "frac_beyond_soft_limit": 0.891,
+  "frac_selfcollide_2cm": 0.173,
+  "foot_z_p1": -0.015,
+  "frac_feet_airborne_15cm": 0.3,
+  "root_z_min": 0.13,
+  "max_joint_vel": 18.4
+ },
+ "obstacles6_subject5": {
+  "seconds": 251.7,
+  "frac_beyond_soft_limit": 0.634,
+  "frac_selfcollide_2cm": 0.112,
+  "foot_z_p1": 0.013,
+  "frac_feet_airborne_15cm": 0.351,
+  "root_z_min": 0.656,
+  "max_joint_vel": 14.3
+ },
+ "push1_subject2": {
+  "seconds": 102.2,
+  "frac_beyond_soft_limit": 0.334,
+  "frac_selfcollide_2cm": 0.021,
+  "foot_z_p1": 0.016,
+  "frac_feet_airborne_15cm": 0.0,
+  "root_z_min": 0.454,
+  "max_joint_vel": 15.4
+ },
+ "pushAndFall1_subject1": {
+  "seconds": 165.3,
+  "frac_beyond_soft_limit": 0.898,
+  "frac_selfcollide_2cm": 0.035,
+  "foot_z_p1": 0.012,
+  "frac_feet_airborne_15cm": 0.0,
+  "root_z_min": 0.148,
+  "max_joint_vel": 25.5
+ },
+ "pushAndFall1_subject4": {
+  "seconds": 165.3,
+  "frac_beyond_soft_limit": 0.481,
+  "frac_selfcollide_2cm": 0.047,
+  "foot_z_p1": -0.006,
+  "frac_feet_airborne_15cm": 0.015,
+  "root_z_min": 0.026,
+  "max_joint_vel": 31.8
+ },
+ "pushAndStumble1_subject2": {
+  "seconds": 226.7,
+  "frac_beyond_soft_limit": 0.514,
+  "frac_selfcollide_2cm": 0.017,
+  "foot_z_p1": 0.002,
+  "frac_feet_airborne_15cm": 0.005,
+  "root_z_min": 0.069,
+  "max_joint_vel": 26.1
+ },
+ "pushAndStumble1_subject3": {
+  "seconds": 226.7,
+  "frac_beyond_soft_limit": 0.729,
+  "frac_selfcollide_2cm": 0.02,
+  "foot_z_p1": 0.017,
+  "frac_feet_airborne_15cm": 0.019,
+  "root_z_min": 0.086,
+  "max_joint_vel": 26.8
+ },
+ "pushAndStumble1_subject5": {
+  "seconds": 226.7,
+  "frac_beyond_soft_limit": 0.684,
+  "frac_selfcollide_2cm": 0.007,
+  "foot_z_p1": 0.015,
+  "frac_feet_airborne_15cm": 0.001,
+  "root_z_min": 0.644,
+  "max_joint_vel": 34.7
+ },
+ "run1_subject2": {
+  "seconds": 237.8,
+  "frac_beyond_soft_limit": 0.46,
+  "frac_selfcollide_2cm": 0.002,
+  "foot_z_p1": 0.015,
+  "frac_feet_airborne_15cm": 0.0,
+  "root_z_min": 0.674,
+  "max_joint_vel": 26.3
+ },
+ "run1_subject5": {
+  "seconds": 237.8,
+  "frac_beyond_soft_limit": 0.892,
+  "frac_selfcollide_2cm": 0.001,
+  "foot_z_p1": 0.017,
+  "frac_feet_airborne_15cm": 0.0,
+  "root_z_min": 0.732,
+  "max_joint_vel": 20.7
+ },
+ "run2_subject1": {
+  "seconds": 244.8,
+  "frac_beyond_soft_limit": 0.772,
+  "frac_selfcollide_2cm": 0.016,
+  "foot_z_p1": 0.013,
+  "frac_feet_airborne_15cm": 0.002,
+  "root_z_min": 0.633,
+  "max_joint_vel": 45.7
+ },
+ "run2_subject4": {
+  "seconds": 244.8,
+  "frac_beyond_soft_limit": 0.419,
+  "frac_selfcollide_2cm": 0.038,
+  "foot_z_p1": 0.012,
+  "frac_feet_airborne_15cm": 0.003,
+  "root_z_min": 0.65,
+  "max_joint_vel": 26.7
+ },
+ "sprint1_subject2": {
+  "seconds": 273.1,
+  "frac_beyond_soft_limit": 0.343,
+  "frac_selfcollide_2cm": 0.071,
+  "foot_z_p1": 0.015,
+  "frac_feet_airborne_15cm": 0.005,
+  "root_z_min": 0.734,
+  "max_joint_vel": 28.1
+ },
+ "sprint1_subject4": {
+  "seconds": 273.1,
+  "frac_beyond_soft_limit": 0.252,
+  "frac_selfcollide_2cm": 0.279,
+  "foot_z_p1": 0.01,
+  "frac_feet_airborne_15cm": 0.003,
+  "root_z_min": 0.676,
+  "max_joint_vel": 46.1
+ },
+ "walk1_subject1": {
+  "seconds": 261.3,
+  "frac_beyond_soft_limit": 0.609,
+  "frac_selfcollide_2cm": 0.156,
+  "foot_z_p1": 0.013,
+  "frac_feet_airborne_15cm": 0.0,
+  "root_z_min": 0.82,
+  "max_joint_vel": 43.1
+ },
+ "walk1_subject2": {
+  "seconds": 261.3,
+  "frac_beyond_soft_limit": 0.234,
+  "frac_selfcollide_2cm": 0.007,
+  "foot_z_p1": 0.012,
+  "frac_feet_airborne_15cm": 0.0,
+  "root_z_min": 0.885,
+  "max_joint_vel": 41.5
+ },
+ "walk1_subject5": {
+  "seconds": 261.3,
+  "frac_beyond_soft_limit": 0.478,
+  "frac_selfcollide_2cm": 0.003,
+  "foot_z_p1": 0.019,
+  "frac_feet_airborne_15cm": 0.0,
+  "root_z_min": 0.811,
+  "max_joint_vel": 37.8
+ },
+ "walk2_subject1": {
+  "seconds": 238.2,
+  "frac_beyond_soft_limit": 0.285,
+  "frac_selfcollide_2cm": 0.17,
+  "foot_z_p1": 0.012,
+  "frac_feet_airborne_15cm": 0.002,
+  "root_z_min": 0.512,
+  "max_joint_vel": 19.6
+ },
+ "walk2_subject3": {
+  "seconds": 238.2,
+  "frac_beyond_soft_limit": 0.729,
+  "frac_selfcollide_2cm": 0.094,
+  "foot_z_p1": 0.015,
+  "frac_feet_airborne_15cm": 0.002,
+  "root_z_min": 0.481,
+  "max_joint_vel": 19.7
+ },
+ "walk2_subject4": {
+  "seconds": 238.2,
+  "frac_beyond_soft_limit": 0.134,
+  "frac_selfcollide_2cm": 0.034,
+  "foot_z_p1": 0.012,
+  "frac_feet_airborne_15cm": 0.001,
+  "root_z_min": 0.698,
+  "max_joint_vel": 30.0
+ },
+ "walk3_subject1": {
+  "seconds": 246.6,
+  "frac_beyond_soft_limit": 0.143,
+  "frac_selfcollide_2cm": 0.031,
+  "foot_z_p1": 0.005,
+  "frac_feet_airborne_15cm": 0.0,
+  "root_z_min": 0.119,
+  "max_joint_vel": 41.1
+ },
+ "walk3_subject2": {
+  "seconds": 246.6,
+  "frac_beyond_soft_limit": 0.297,
+  "frac_selfcollide_2cm": 0.052,
+  "foot_z_p1": 0.012,
+  "frac_feet_airborne_15cm": 0.0,
+  "root_z_min": 0.846,
+  "max_joint_vel": 35.6
+ },
+ "walk3_subject3": {
+  "seconds": 246.6,
+  "frac_beyond_soft_limit": 0.37,
+  "frac_selfcollide_2cm": 0.119,
+  "foot_z_p1": 0.023,
+  "frac_feet_airborne_15cm": 0.002,
+  "root_z_min": 0.463,
+  "max_joint_vel": 11.8
+ },
+ "walk3_subject4": {
+  "seconds": 246.6,
+  "frac_beyond_soft_limit": 0.235,
+  "frac_selfcollide_2cm": 0.113,
+  "foot_z_p1": -0.035,
+  "frac_feet_airborne_15cm": 0.0,
+  "root_z_min": 0.015,
+  "max_joint_vel": 48.0
+ },
+ "walk3_subject5": {
+  "seconds": 246.6,
+  "frac_beyond_soft_limit": 0.988,
+  "frac_selfcollide_2cm": 0.002,
+  "foot_z_p1": 0.009,
+  "frac_feet_airborne_15cm": 0.0,
+  "root_z_min": 0.722,
+  "max_joint_vel": 13.0
+ },
+ "walk4_subject1": {
+  "seconds": 163.9,
+  "frac_beyond_soft_limit": 0.245,
+  "frac_selfcollide_2cm": 0.013,
+  "foot_z_p1": 0.02,
+  "frac_feet_airborne_15cm": 0.0,
+  "root_z_min": 0.752,
+  "max_joint_vel": 12.5
+ }
+}
