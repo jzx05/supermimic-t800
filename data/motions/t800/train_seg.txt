@@ -1,0 +1,1 @@
+/root/rivermind-data/motions/t800/lafan1_seg/dance2_subject1_20s.npz,/root/rivermind-data/motions/t800/lafan1_seg/fight1_subject2_20s.npz,/root/rivermind-data/motions/t800/lafan1_seg/run1_subject2_20s.npz,/root/rivermind-data/motions/t800/lafan1_seg/walk1_subject2_20s.npz

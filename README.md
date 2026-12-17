@@ -16,6 +16,8 @@ Experiments that port [SuperMimic](https://github.com/HybridRobotics/supermimic)
 | `gmr/` | headless LAFAN1 BVH to T800 retargeting (EngineAI GMR), batch CSV to npz, per-clip quality report |
 | `motions/*.txt` | train and holdout clip lists |
 | `results/` | evaluation JSONL for every run |
+| `data/motions/` | all motions used: EngineAI official T800 dance, G1 LAFAN1 run1_subject5, LAFAN1 retargeted to T800 (77 CSV + npz and per-clip quality) |
+| `data/lafan1_raw/` | LAFAN1 BVH source files |
 | `figures/` | preview frames |
 
 Checkpoints are on ModelScope; see that model card for details.
@@ -50,4 +52,4 @@ Going from 4 to 96 minutes of data roughly halves the error on unseen performers
 
 - The T800 actuator gains and armature follow EngineAI's Isaac Lab config. The official 1 to 3 step actuator delay is not modelled yet.
 - These are the standard T800 model (`t800/`), not the T800 Pro.
-- Data licences: LAFAN1 is CC BY-NC-ND 4.0 (non-commercial), and EngineAI assets are BSD-3. Retargeted motion files are not included in this repository.
+- Data licences: LAFAN1 is CC BY-NC-ND 4.0 (non-commercial), and EngineAI assets are BSD-3. The motion data (retargeted and raw) is included in this private repository; keep it private, since LAFAN1's licence forbids redistribution.
